@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.class
+venv/
+env/
+ENV/
+
+# Large files (don't upload model weights or images)
+checkpoints/*.pt
+checkpoints/*.pth
+outputs/
+*.png
+*.jpg
+*.jpeg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

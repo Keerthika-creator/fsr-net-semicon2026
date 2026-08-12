@@ -1,0 +1,34 @@
+# Data
+data:
+  train_dir: "data/train"
+  val_dir: "data/val"
+  img_size: 512
+  batch_size: 8
+  num_workers: 4
+
+# Model
+model:
+  in_channels: 1
+  out_channels: 1
+  scale_factor: 2
+  num_res_blocks: 4
+
+# Loss weights
+loss:
+  lambda_rec: 1.0
+  lambda_perc: 0.05
+  lambda_freq: 0.5
+  lambda_defect: 0.3
+
+# Training
+training:
+  epochs: 50
+  lr: 1e-4
+  weight_decay: 1e-5
+  save_every: 5
+  device: "cuda"
+
+# Inference
+inference:
+  model_path: "checkpoints/fsr_net_best.pt"
+  output_dir: "outputs/restored"
